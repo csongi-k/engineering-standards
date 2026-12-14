@@ -55,3 +55,11 @@ The framework follows [Semantic Versioning](https://semver.org/), subject to the
   retries, timeouts, partial failures, resource cleanup,
   cancellation, sensitive information, and failure-path
   verification.
+  - Initial core testing and verification standards covering
+  testing strategy, risk-based verification, testing levels,
+  behavioral verification, regression prevention, critical
+  workflows, failure paths, integration boundaries, test
+  design, assertions, isolation, determinism, test data,
+  test doubles, reproducibility, verification coverage,
+  test maintenance, verification integrity, accurate
+  reporting, and required quality gates.
