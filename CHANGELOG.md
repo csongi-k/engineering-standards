@@ -48,3 +48,10 @@ The framework follows [Semantic Versioning](https://semver.org/), subject to the
   operation intent, Boolean semantics, side effects,
   measurement units, collections, identifiers, data
   transformations, misleading names, and naming conventions.
+  - Initial core error-handling standards covering failure
+  propagation, handling boundaries, failure classification,
+  failure contracts, causal information, error translation,
+  silent failures, diagnostic reporting, recovery, fallbacks,
+  retries, timeouts, partial failures, resource cleanup,
+  cancellation, sensitive information, and failure-path
+  verification.
