@@ -36,3 +36,10 @@ The framework follows [Semantic Versioning](https://semver.org/), subject to the
   structural complexity, organizational consistency,
   generated artifacts, tests, configuration, resources,
   and controlled structural evolution.
+  - Initial core coding standards covering implementation
+  readability, responsibilities, control-flow complexity,
+  behavioral contracts, type guarantees, side effects,
+  state mutation, authoritative values, reuse, indirection,
+  obsolete implementations, comments, critical assumptions,
+  resource management, concurrency, temporary implementations,
+  defect concealment, formatting, and generalization.
