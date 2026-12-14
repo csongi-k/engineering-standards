@@ -194,7 +194,7 @@ Contract changes should be treated as deliberate changes to the corresponding in
 
 **Status:** Draft
 
-**Requirement level:** MUST
+**Requirement level:** MUST NOT
 
 **Scope:** Implementations using programming languages, static analysis systems, schema systems, or other mechanisms that provide type guarantees.
 

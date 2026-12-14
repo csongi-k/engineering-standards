@@ -43,3 +43,8 @@ The framework follows [Semantic Versioning](https://semver.org/), subject to the
   obsolete implementations, comments, critical assumptions,
   resource management, concurrency, temporary implementations,
   defect concealment, formatting, and generalization.
+  - Initial core naming standards covering semantic clarity,
+  domain terminology, naming consistency, abbreviations,
+  operation intent, Boolean semantics, side effects,
+  measurement units, collections, identifiers, data
+  transformations, misleading names, and naming conventions.
