@@ -30,3 +30,9 @@ The framework follows [Semantic Versioning](https://semver.org/), subject to the
   integrations, trust boundaries, communication contracts,
   failure modes, architectural decisions, compliance
   verification, and architectural evolution.
+  - Initial core project structure standards covering
+  architectural alignment, file placement, colocation,
+  public and private implementations, shared ownership,
+  structural complexity, organizational consistency,
+  generated artifacts, tests, configuration, resources,
+  and controlled structural evolution.
