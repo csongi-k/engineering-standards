@@ -23,3 +23,10 @@ The framework follows [Semantic Versioning](https://semver.org/), subject to the
   implementation, consistency, correctness, maintainability,
   evidence-based decisions, security and privacy, verifiability,
   controlled evolution, abstraction, and engineering trade-offs.
+  - Initial core architectural standards covering
+  architectural boundaries, component responsibilities,
+  dependency direction, public interfaces, encapsulation,
+  data ownership, business rule authority, external
+  integrations, trust boundaries, communication contracts,
+  failure modes, architectural decisions, compliance
+  verification, and architectural evolution.
