@@ -1,0 +1,19 @@
+# Changelog
+
+All notable changes to the Engineering Standards Framework will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+The framework follows [Semantic Versioning](https://semver.org/), subject to the compatibility and versioning policies defined in the Engineering Standards Specification.
+
+## [Unreleased]
+
+### Added
+
+- Initial Engineering Standards Framework repository.
+- Framework purpose, scope, objectives, and design principles.
+- Engineering Standards Specification defining rule structure, applicability, composition, requirement levels, lifecycle, exceptions, enforcement, and compatibility.
+- Canonical engineering rule template.
+- Engineering standards category and identifier registry.
+- AI agent instructions for maintaining and extending the framework.
+- Contribution, review, governance, and release management process.
