@@ -17,3 +17,9 @@ The framework follows [Semantic Versioning](https://semver.org/), subject to the
 - Engineering standards category and identifier registry.
 - AI agent instructions for maintaining and extending the framework.
 - Contribution, review, governance, and release management process.
+- Initial core engineering principles covering simplicity,
+  proportionality, authoritative knowledge, separation of
+  concerns, cohesion, coupling, explicitness, speculative
+  implementation, consistency, correctness, maintainability,
+  evidence-based decisions, security and privacy, verifiability,
+  controlled evolution, abstraction, and engineering trade-offs.
